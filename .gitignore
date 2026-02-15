@@ -1,0 +1,6 @@
+DS_Store
+*.pt
+catboost_info/
+__pycache__/
+.venv/
+artifacts/
